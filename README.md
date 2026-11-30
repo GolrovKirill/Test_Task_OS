@@ -26,6 +26,9 @@ pip install -e ".[dev]"
 ./scripts/run.sh
 ```
 
+Альтернатива для запуска из IDE: `python dev.py` (или F5 с файлом `dev.py` как
+startup-скриптом) — та же конфигурация, что у `./scripts/run.sh`.
+
 API: http://127.0.0.1:8000 · Swagger: http://127.0.0.1:8000/docs
 
 Проверка:
